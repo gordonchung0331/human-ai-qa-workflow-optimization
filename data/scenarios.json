@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_id": "Conservative",
+    "budget": 1500,
+    "human_capacity": 200,
+    "risk_limit": 10,
+    "deadline_minutes": 10,
+    "epsilon": 0.000001
+  },
+  {
+    "scenario_id": "Base",
+    "budget": 2000,
+    "human_capacity": 300,
+    "risk_limit": 5,
+    "deadline_minutes": 10,
+    "epsilon": 0.000001
+  },
+  {
+    "scenario_id": "Optimistic",
+    "budget": 2500,
+    "human_capacity": 400,
+    "risk_limit": 3,
+    "deadline_minutes": 10,
+    "epsilon": 0.000001
+  }
+]
