@@ -1,0 +1,5 @@
+numpy>=1.24
+pandas>=2.0
+# PuLP 4.x changed the API this code uses (LpVariable cat=, PULP_CBC_CMD);
+# the 2.x series is required.
+PuLP>=2.7,<3

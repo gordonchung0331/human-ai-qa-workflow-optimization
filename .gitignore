@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated outputs (regenerable by running the scripts)
+results/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
